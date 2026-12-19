@@ -1,0 +1,25 @@
+TRÉSOR SPACE V36 — PRÉPARATION ANDROID
+
+Cette archive conserve les fichiers web V36 d'origine et ajoute une configuration Capacitor ainsi qu'un workflow GitHub Actions pour générer un APK de test.
+
+IDENTIFIANT ANDROID
+com.tresorspace.app
+
+NOM
+Trésor Space
+
+IMPORTANT
+- Le site chargé par l'application est actuellement https://calm-starlight-bfeda9.netlify.app afin de conserver les fonctions hébergées sur Netlify et les connexions Supabase existantes.
+- Le téléphone doit avoir une connexion Internet.
+- Cette configuration est une première enveloppe Android de test. Les notifications push natives, les liens profonds, la politique de confidentialité et la signature de publication Google Play doivent être vérifiés/configurés séparément.
+- Ne partagez jamais une clé Supabase service_role ou un secret VAPID privé dans le code de l'application.
+
+GÉNÉRATION APK VIA GITHUB ACTIONS
+1. Importer le contenu de cette archive dans le dépôt GitHub, à la racine (index.html doit être à la racine).
+2. Commit et push sur la branche main.
+3. Ouvrir l'onglet Actions du dépôt GitHub.
+4. Choisir « Build Trésor Space Android APK » puis « Run workflow » si nécessaire.
+5. À la fin du workflow, télécharger l'artefact « tresor-space-v36-debug-apk ».
+6. Extraire l'artefact pour obtenir app-debug.apk et l'installer sur un téléphone Android pour les tests.
+
+Pour Google Play, il faudra ensuite produire un AAB signé avec une clé de signature que le propriétaire conserve en lieu sûr.
